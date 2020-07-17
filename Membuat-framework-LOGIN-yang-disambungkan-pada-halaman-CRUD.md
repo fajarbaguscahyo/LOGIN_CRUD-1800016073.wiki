@@ -31,7 +31,7 @@ Masih di dalam model M_user , fungsinya untuk menghapus data
 *.hasil
 ![hasil1](https://user-images.githubusercontent.com/62321614/87801904-9f283880-c87a-11ea-9cf2-b9a769087ae0.PNG)
 ![hasil2](https://user-images.githubusercontent.com/62321614/87801910-a0596580-c87a-11ea-9ffa-7dd63590fc10.PNG)
-![2](https://user-images.githubusercontent.com/62321614/87801914-a0f1fc00-c87a-11ea-86cd-abfffa0dcba5.PNG)
+di atas merupakan hasil dari pembuatan framework yang di hubungkan pada CRUD
 
 
 
