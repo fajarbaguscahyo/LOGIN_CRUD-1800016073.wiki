@@ -4,11 +4,11 @@ Welcome to the LOGIN_CRUD-1800016073 wiki!
 ![1](https://user-images.githubusercontent.com/62321614/87800892-2c6a8d80-c879-11ea-83d0-bf0abd46514e.PNG)
 
 * selanjutnya Kita akan menggunakan database yang sebelumnya kita buat pada  form login dimana halaman login ini akan di arahkan pada CRUD.
-
+![2](https://user-images.githubusercontent.com/62321614/87800894-2d032400-c879-11ea-8e01-414f6eb12618.PNG)
 
 * Untuk tampilan dari halaman user sendiri  untuk memuat tombol  tambah data, edit, delete, dan logout, kemudian apabila tombol delete di klik akan 
   menampilkan dialog konfirmasi sebelum data dihapus.
-![2](https://user-images.githubusercontent.com/62321614/87800894-2d032400-c879-11ea-8e01-414f6eb12618.PNG)
+
 ![3 2](https://user-images.githubusercontent.com/62321614/87800871-2674ac80-c879-11ea-9e8f-4f2ba4b5bc15.PNG)
 ![3 1](https://user-images.githubusercontent.com/62321614/87800896-2d9bba80-c879-11ea-8f5e-b5ab65ef5547.PNG)
 ![3 3](https://user-images.githubusercontent.com/62321614/87800879-28d70680-c879-11ea-9c80-66ca0829bd02.PNG)
